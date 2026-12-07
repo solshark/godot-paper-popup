@@ -45,6 +45,13 @@ per-pixel rotation of the blur's taps uses interleaved gradient noise, after
 Jorge Jimenez, "Next Generation Post Processing in Call of Duty: Advanced
 Warfare" (SIGGRAPH 2014).
 
+## Integer hash
+
+The grain in `popup/shaders/grade.gdshader` and the flicker of the practical
+lights in `demo/noir_spread.gd` use the "lowbias32" integer hash by Chris
+Wellons (https://github.com/skeeto/hash-prospector,
+https://nullprogram.com/blog/2018/07/31/), released into the public domain.
+
 ## Paper texture
 
 `popup/textures/Paper005_1K-JPG_Color.jpg`: Created using Paper 005 from
