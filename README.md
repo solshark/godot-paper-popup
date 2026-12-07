@@ -132,7 +132,7 @@ L steps through how the frame is built up, as listed in `layers.json`:
 | L6 | With the grade (the finished look under the light in use) |
 | prints_off | The finished frame with the prints off |
 
-Each step starts from the finished frame. With the practical lights on, their glow stays in every step.
+Each step starts from the finished frame. With the practical lights on, their glowing parts (the window, the hallway, the lamp's panes, the neon tube) are part of the prints, so they go dark in L1 and prints_off; the pool and the red spill are lights and stay.
 
 ## Limits
 

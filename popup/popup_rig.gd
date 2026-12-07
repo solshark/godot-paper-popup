@@ -199,8 +199,8 @@ func set_mode(m: String) -> void:
 	_set_mode_values()
 
 
-func set_grain_seed(seed: float) -> void:
-	_grade_material.set_shader_parameter("seed", seed)
+func set_grain_seed(value: float) -> void:
+	_grade_material.set_shader_parameter("seed", value)
 
 
 ## A material for cards cut from a print (or plain, without one).

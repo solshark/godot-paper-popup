@@ -1,5 +1,5 @@
 {
-	"_about": "The layer steps, shown in order with L: L1 plain cards under flat light, no lens, no grade; L2 the prints; L3 the key light alone; L4 the full light; L5 with the lens; L6 with the grade of the light in use (paper or noir); prints_off the finished frame with the prints off. With the practical lights on, their glow stays in every step. Each step is a set of PopupRig.configure() values.",
+	"_about": "The layer steps, shown in order with L: L1 plain cards under flat light, no lens, no grade; L2 the prints; L3 the key light alone; L4 the full light; L5 with the lens; L6 with the grade of the light in use (paper or noir); prints_off the finished frame with the prints off. Each step starts from the finished frame. With the practical lights on, their glowing parts are part of the prints, so they go dark in L1 and prints_off; the pool and the red spill are lights and stay. Each step is a set of PopupRig.configure() values.",
 	"L1": {
 		"mode": "flat",
 		"mat_contact_strength": 0.0,
@@ -27,9 +27,7 @@
 		"contrast": 1.0,
 		"saturation": 1.0,
 		"grain": 0.0,
-		"vignette": 0.0,
-		"mat_use_print": true,
-		"mat_use_street": true
+		"vignette": 0.0
 	},
 	"L3": {
 		"mode": "key_only",
@@ -40,9 +38,7 @@
 		"contrast": 1.0,
 		"saturation": 1.0,
 		"grain": 0.0,
-		"vignette": 0.0,
-		"mat_use_print": true,
-		"mat_use_street": true
+		"vignette": 0.0
 	},
 	"L4": {
 		"mode": "full",
@@ -53,9 +49,7 @@
 		"contrast": 1.0,
 		"saturation": 1.0,
 		"grain": 0.0,
-		"vignette": 0.0,
-		"mat_use_print": true,
-		"mat_use_street": true
+		"vignette": 0.0
 	},
 	"L5": {
 		"mode": "full",
@@ -66,16 +60,12 @@
 		"contrast": 1.0,
 		"saturation": 1.0,
 		"grain": 0.0,
-		"vignette": 0.0,
-		"mat_use_print": true,
-		"mat_use_street": true
+		"vignette": 0.0
 	},
 	"L6": {
 		"mode": "full",
 		"mat_contact_strength": 1.0,
-		"lens_enabled": true,
-		"mat_use_print": true,
-		"mat_use_street": true
+		"lens_enabled": true
 	},
 	"prints_off": {
 		"mode": "full",

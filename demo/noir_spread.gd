@@ -442,9 +442,9 @@ func _apply_folds() -> void:
 		if not (piece["root"] as Node3D).visible:
 			continue
 		for c in piece["contacts"]:
-			var owner: Node3D = c[2]
-			var a: Vector3 = owner.to_global(c[0])
-			var b: Vector3 = owner.to_global(c[1])
+			var card_node: Node3D = c[2]
+			var a: Vector3 = card_node.to_global(c[0])
+			var b: Vector3 = card_node.to_global(c[1])
 			var lift := 1.0
 			for i in c[3]:
 				lift = minf(lift, folds[i]["spring"].p)
@@ -456,11 +456,11 @@ func _apply_folds() -> void:
 	_apply_practicals()
 
 
-func _rock(parent: Node3D, base: Transform3D, sign: float, front: float, label: String, back := 0.0) -> Node3D:
+func _rock(parent: Node3D, base: Transform3D, fold_sign: float, front: float, label: String, back := 0.0) -> Node3D:
 	var node := Node3D.new()
 	node.name = label
 	parent.add_child(node)
-	folds.append({"spring": HingeSpring.new(), "node": node, "kind": "rock", "base": base, "front": front, "back": back, "sign": sign, "name": label})
+	folds.append({"spring": HingeSpring.new(), "node": node, "kind": "rock", "base": base, "front": front, "back": back, "sign": fold_sign, "name": label})
 	return node
 
 
@@ -579,19 +579,19 @@ func _build_block() -> void:
 
 ## A single cut card on a rock fold, faced to the camera (plus turn_deg),
 ## lying back (away from the camera) or forward while flat.
-func _build_card(label: String, tex: Texture2D, height: float, pos: Vector3, thick: float, turn_deg: float, sign: float, radius: float, face_camera := true, mat: ShaderMaterial = null) -> MeshInstance3D:
+func _build_card(label: String, tex: Texture2D, height: float, pos: Vector3, thick: float, turn_deg: float, fold_sign: float, radius: float, face_camera := true, mat: ShaderMaterial = null) -> MeshInstance3D:
 	var o := PopupCardMesh.outline(_image(tex))
 	var root := Node3D.new()
 	root.name = label
 	root.position = pos + Vector3(0, 0.002, 0)
 	root.rotation.y = _facing(pos, turn_deg) if face_camera else deg_to_rad(turn_deg)
 	add_child(root)
-	var hinge := _rock(root, Transform3D(), sign, thick, label)
+	var hinge := _rock(root, Transform3D(), fold_sign, thick, label)
 	var mi := _mesh(PopupCardMesh.build(o, height, thick, 0.0), mat if mat else rig.card_material(tex), PopupCardMesh.uv_clip(o))
 	hinge.add_child(mi)
 	var i := folds.size() - 1
-	var scale := height / (float(o["hinge_y"]) - Rect2(o["crop"]).position.y)
-	var half := float(o["stem_width"]) * scale * 0.5
+	var px_scale := height / (float(o["hinge_y"]) - Rect2(o["crop"]).position.y)
+	var half := float(o["stem_width"]) * px_scale * 0.5
 	pieces.append({
 		"name": label, "root": root, "parts": [[i]], "centre": pos,
 		"contacts": [[Vector3(-half, 0, thick * 0.5), Vector3(half, 0, thick * 0.5), root, [i], radius]],
@@ -711,7 +711,7 @@ func _build_practicals() -> void:
 	_sign_mat.set_shader_parameter("emit_mask_a", MASK_TUBE)
 	# The panes' centre on the lamp's card, in the card's metres.
 	var o := PopupCardMesh.outline(_image(LAMP))
-	var scale := LAMP_H / (float(o["hinge_y"]) - Rect2(o["crop"]).position.y)
+	var px_scale := LAMP_H / (float(o["hinge_y"]) - Rect2(o["crop"]).position.y)
 	var m := _image(MASK_PANES)
 	var sum := Vector2.ZERO
 	var n := 0.0
@@ -722,7 +722,7 @@ func _build_practicals() -> void:
 				sum += Vector2(x, y) * w
 				n += w
 	var c := sum / maxf(n, 1.0)
-	var at := Vector3((c.x - float(o["stem_x"])) * scale, (float(o["hinge_y"]) - c.y) * scale, THICK * 0.5)
+	var at := Vector3((c.x - float(o["stem_x"])) * px_scale, (float(o["hinge_y"]) - c.y) * px_scale, THICK * 0.5)
 	var hinge := _lamp_card.get_parent() as Node3D
 	var root := hinge.get_parent() as Node3D
 	var aim := root.to_local(lamp_pos.lerp(detective_pos, float(prac["pool_aim"])))
