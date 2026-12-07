@@ -1,0 +1,10 @@
+Excerpt for the episode 3 text card: from noir_detective.txt, the reference line (verbatim, rewrapped).
+7 lines, at most 40 characters each. Shown beside the facade print (the attached reference) and the detective print (the result).
+
+noir_facade.png: the approved first
+print of this set and its house style.
+Match its print character exactly:
+the fine engraved texture, the line
+weight, the density of detail and its
+neutral middle greys. This picture
+must look printed by the same hand.

@@ -1,0 +1,48 @@
+{
+	"_about": "The practical lights: emission on the window, the hallway, the lamp's panes and the neon tube (the card shader's emission masks); the lamp's pool (a spot light inside the lantern); the neon's red spill (an omni light). Colours as [r, g, b]; the pool's angle in degrees; pool_aim is how far from the lamp's base towards the detective the pool's centre falls. The spill stands spill_out metres off the blade's glass at spill_height of the blade's height. Glow comes on with the practicals: only their emissive parts pass its threshold.",
+	"window_color": [
+		1.0,
+		0.88,
+		0.7
+	],
+	"window_energy": 1.6,
+	"hall_color": [
+		1.0,
+		0.9,
+		0.74
+	],
+	"hall_energy": 0.5,
+	"panes_color": [
+		1.0,
+		0.92,
+		0.78
+	],
+	"panes_energy": 3.0,
+	"pool_color": [
+		1.0,
+		0.94,
+		0.85
+	],
+	"pool_energy": 5.0,
+	"pool_range": 6.0,
+	"pool_angle": 40.0,
+	"pool_attenuation": 1.0,
+	"pool_aim": 0.2,
+	"tube_color": [
+		1.0,
+		0.06,
+		0.04
+	],
+	"tube_energy": 5.0,
+	"spill_color": [
+		1.0,
+		0.12,
+		0.08
+	],
+	"spill_energy": 0.45,
+	"spill_range": 2.0,
+	"spill_attenuation": 2.0,
+	"spill_out": 0.25,
+	"spill_height": 0.3,
+	"glow_intensity": 0.5
+}

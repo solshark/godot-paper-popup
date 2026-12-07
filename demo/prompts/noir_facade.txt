@@ -1,0 +1,16 @@
+Generate exactly one image, once; do not retry. Do not save, copy or edit any file. Use only the built-in image generation; if it is not available, stop and say so rather than use any other tool or API.
+
+Reference images, in order:
+1. ref_gable_grey.png: an approved print from the studio's house style, shown in greyscale. Match its print character exactly: the fine engraved texture, the line weight and the density of detail. Do not copy its subject, its gable, its brick or its darker values: this picture is a different, flat-topped stone building in lighter middle greys.
+
+Style for this picture:
+- A black-and-white printed cardstock illustration, as printed on a cut-and-fold paper model of a 1940s American city street. Neutral grey ink on a neutral grey-white card, with no colour at all: no sepia, no blue, no warm or cool tint. Crisp print on matte card, never soft, felt-like, plush, clay or 3D-rendered.
+- Fine printed detail drawn flat, as in an engraving: stone courses, brickwork, window frames and sashes, mouldings. The values sit mostly in the middle greys, from light grey to dark grey; small areas of near-white and near-black only. Never large areas of black.
+- Even, flat, daytime light: the picture is not a night scene. No night sky, no glow, no lit-up light sources, no rim light, no dramatic lighting.
+- A perfectly flat, straight-on view of one face, with no perspective, no foreshortening and no visible thickness.
+- No cast shadows, no drop shadow, no ambient occlusion and no lighting gradient baked in.
+- No outline, border or white rim around the shape.
+- No text, letters, numbers, signs or logos anywhere.
+
+This picture (portrait 1024 x 1536, plain white margin):
+The front face of a three-storey 1940s city hotel block, as one flat rectangle with a flat top: no gable, no pitched roof. The face is centred and fills about 90 % of the picture's height; plain white outside it. Smooth mid-grey stone blocks with fine lighter mortar lines, a mid-grey stone plinth from 0 to 6 %, a projecting stone string course at 34 % and another at 64 %, and a moulded cornice from 92 to 100 %. Ground floor: an open doorway right of centre, its door swung inward, the hallway behind it plain dark grey; to the left of the door, one wide shop window with a half-lowered venetian blind printed in grey slats; above the door, a plain stretch of stone wall about one door-width wide with no window, left empty (draw no sign there). First and second floors: three tall rectangular sash windows each, evenly spaced and lined up above each other, mid-dark grey glass in lighter grey frames. One window, the middle window of the second floor, is pale grey instead, with a half-drawn venetian blind and, behind its slats, the mid-grey silhouette of a woman's head and shoulders in profile. No fire escape, awning, sign, lamp or person anywhere else.

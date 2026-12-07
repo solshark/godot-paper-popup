@@ -1,0 +1,66 @@
+{
+	"_about": "The noir light: a hard, cool moonlight key from the left (0.02 degrees, so the blind stripes stay sharp at the cookie's distance), almost no fill or sky, no warm leak, black cut lines and contact shadows, contrast 1.2 (Godot's contrast pivots on 0.5, and more clipped the darks to black), heavier grain and a neutral vignette. The camera and the lens are the paper light's.",
+	"pitch_deg": 42.0,
+	"yaw_deg": 32.0,
+	"fov": 28.0,
+	"distance": 15.0,
+	"target": [
+		0.9,
+		1.25,
+		1.25
+	],
+	"focus_band": 1.6,
+	"aperture": 0.12,
+	"max_radius": 16.0,
+	"tilt": 0.5,
+	"key_azimuth_deg": 70.0,
+	"key_elevation_deg": 30.0,
+	"key_energy": 1.0,
+	"key_softness": 0.02,
+	"key_color": [
+		0.94,
+		0.96,
+		1.0
+	],
+	"fill_ratio": 0.03,
+	"fill_color": [
+		0.97,
+		0.98,
+		1.0
+	],
+	"sky_ratio": 0.03,
+	"sky_color": [
+		0.96,
+		0.97,
+		1.0
+	],
+	"leak": 0.0,
+	"tonemapper": "filmic",
+	"exposure": 1.1,
+	"contrast": 1.2,
+	"saturation": 0.95,
+	"grain": 0.035,
+	"vignette": 0.6,
+	"vignette_tint": [
+		1.0,
+		1.0,
+		1.0
+	],
+	"mat_edge_color": [
+		0.02,
+		0.02,
+		0.025
+	],
+	"mat_highlight_color": [
+		0.9,
+		0.93,
+		0.98
+	],
+	"mat_highlight_amount": 0.7,
+	"mat_contact_tint": [
+		0.02,
+		0.02,
+		0.03
+	],
+	"mat_contact_strength": 1.0
+}

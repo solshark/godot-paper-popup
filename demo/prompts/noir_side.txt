@@ -1,0 +1,16 @@
+Generate exactly one image, once; do not retry. Do not save, copy or edit any file. Use only the built-in image generation; if it is not available, stop and say so rather than use any other tool or API.
+
+Reference images, in order:
+1. noir_facade.png: the approved first print of this set and its house style. Match its print character exactly: the fine engraved texture, the line weight, the density of detail and its neutral middle greys. This picture must look printed by the same hand. Do not copy its subject unless this picture's description asks for it.
+
+Style for this picture:
+- A black-and-white printed cardstock illustration, as printed on a cut-and-fold paper model of a 1940s American city street. Neutral grey ink on a neutral grey-white card, with no colour at all: no sepia, no blue, no warm or cool tint. Crisp print on matte card, never soft, felt-like, plush, clay or 3D-rendered.
+- Fine printed detail drawn flat, as in an engraving: stone courses, brickwork, window frames and sashes, mouldings. The values sit mostly in the middle greys, from light grey to dark grey; small areas of near-white and near-black only. Never large areas of black.
+- Even, flat, daytime light: the picture is not a night scene. No night sky, no glow, no lit-up light sources, no rim light, no dramatic lighting.
+- A perfectly flat, straight-on view of one face, with no perspective, no foreshortening and no visible thickness.
+- No cast shadows, no drop shadow, no ambient occlusion and no lighting gradient baked in.
+- No outline, border or white rim around the shape.
+- No text, letters, numbers, signs or logos anywhere.
+
+This picture (portrait 1024 x 1536, plain white margin):
+The side wall of the same hotel block as the reference, as one flat rectangle with a flat top, filling about 90 % of the picture's height; plain white outside it. The same mid-grey stone blocks, the same corner quoins down both edges, and the same bands at the same heights as the reference: a mid-grey stone plinth from 0 to 5.5 %, a projecting stone string course at 35.5 % and another at 62.6 %, and the same moulded cornice from 91 to 100 %. Two tall sash windows on each of the three floors, lined up above each other, mid-dark grey glass in lighter grey frames, matching the reference's windows. A black iron fire escape printed flat on the wall between the upper floors: two small landings with railings and one ladder, drawn in thin dark lines, with no depth. No door, sign, lamp or person.

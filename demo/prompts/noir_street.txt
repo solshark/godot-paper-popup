@@ -1,0 +1,16 @@
+Generate exactly one image, once; do not retry. Do not save, copy or edit any file. Use only the built-in image generation; if it is not available, stop and say so rather than use any other tool or API.
+
+Reference images, in order:
+1. noir_facade.png: the approved first print of this set and its house style. Match its print character exactly: the fine engraved texture, the line weight, the density of detail and its neutral middle greys. This picture must look printed by the same hand. Do not copy its subject unless this picture's description asks for it.
+
+Style for this picture:
+- A black-and-white printed cardstock illustration, as printed on a cut-and-fold paper model of a 1940s American city street. Neutral grey ink on a neutral grey-white card, with no colour at all: no sepia, no blue, no warm or cool tint. Crisp print on matte card, never soft, felt-like, plush, clay or 3D-rendered.
+- Fine printed detail drawn flat, as in an engraving: stone courses, brickwork, window frames and sashes, mouldings. The values sit mostly in the middle greys, from light grey to dark grey; small areas of near-white and near-black only. Never large areas of black.
+- Even, flat, daytime light: the picture is not a night scene. No night sky, no glow, no lit-up light sources, no rim light, no dramatic lighting.
+- A perfectly flat, straight-on view of one face, with no perspective, no foreshortening and no visible thickness.
+- No cast shadows, no drop shadow, no ambient occlusion and no lighting gradient baked in.
+- No outline, border or white rim around the shape.
+- No text, letters, numbers, signs or logos anywhere.
+
+This picture (landscape 1536 x 1024, none (fills the frame)):
+A city street seen from straight above, as a flat printed page filling the whole picture. Across the lower two thirds, a carriageway of small mid-grey granite setts in running rows, with one round iron manhole cover. Along the top third, a pavement of large pale-grey square flagstones, separated from the carriageway by a straight kerb of long stone blocks running from the left edge to the right edge, with one iron drain grate set in the kerb. Dry, even, daytime light. No buildings, people, vehicles, tracks, puddles, leaves or shadows.

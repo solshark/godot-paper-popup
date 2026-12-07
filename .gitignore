@@ -1,0 +1,10 @@
+# Godot
+.godot/
+*.translation
+export_presets.cfg
+export_credentials.cfg
+build/
+
+# macOS and Windows
+.DS_Store
+Thumbs.db

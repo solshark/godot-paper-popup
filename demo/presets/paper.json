@@ -1,0 +1,66 @@
+{
+	"_about": "The paper light: a warm, low key with soft shadows that fall to a warm leak, a gentle Filmic grade and a warm vignette, with the spread's camera and lens. Every key is one PopupRig.configure() accepts, except target, which the demo sets directly. Keys starting with mat_ set that parameter on every card and page material.",
+	"pitch_deg": 42.0,
+	"yaw_deg": 32.0,
+	"fov": 28.0,
+	"distance": 15.0,
+	"target": [
+		0.9,
+		1.25,
+		1.25
+	],
+	"focus_band": 1.6,
+	"aperture": 0.12,
+	"max_radius": 16.0,
+	"tilt": 0.5,
+	"key_azimuth_deg": 55.0,
+	"key_elevation_deg": 50.0,
+	"key_energy": 0.75,
+	"key_softness": 1.5,
+	"key_color": [
+		1.0,
+		0.96,
+		0.9
+	],
+	"fill_ratio": 0.27,
+	"fill_color": [
+		1.0,
+		1.0,
+		1.0
+	],
+	"sky_ratio": 0.14,
+	"sky_color": [
+		1.0,
+		1.0,
+		1.0
+	],
+	"leak": 0.22,
+	"tonemapper": "filmic",
+	"exposure": 0.9,
+	"contrast": 1.0,
+	"saturation": 0.95,
+	"grain": 0.01,
+	"vignette": 0.32,
+	"vignette_tint": [
+		0.45,
+		0.8,
+		1.3
+	],
+	"mat_edge_color": [
+		0.1,
+		0.06,
+		0.032
+	],
+	"mat_highlight_color": [
+		0.97,
+		0.91,
+		0.79
+	],
+	"mat_highlight_amount": 0.35,
+	"mat_contact_tint": [
+		0.353,
+		0.196,
+		0.078
+	],
+	"mat_contact_strength": 1.0
+}

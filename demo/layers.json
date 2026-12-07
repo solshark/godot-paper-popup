@@ -1,0 +1,92 @@
+{
+	"_about": "The layer steps, shown in order with L: L1 plain cards under flat light, no lens, no grade; L2 the prints; L3 the key light alone; L4 the full light; L5 with the lens; L6 with the grade of the light in use (paper or noir); prints_off the finished frame with the prints off. With the practical lights on, their glow stays in every step. Each step is a set of PopupRig.configure() values.",
+	"L1": {
+		"mode": "flat",
+		"mat_contact_strength": 0.0,
+		"lens_enabled": false,
+		"tonemapper": "linear",
+		"exposure": 1.0,
+		"contrast": 1.0,
+		"saturation": 1.0,
+		"grain": 0.0,
+		"vignette": 0.0,
+		"mat_use_print": false,
+		"mat_use_street": false,
+		"mat_plain_color": [
+			0.93,
+			0.91,
+			0.87
+		]
+	},
+	"L2": {
+		"mode": "flat",
+		"mat_contact_strength": 0.0,
+		"lens_enabled": false,
+		"tonemapper": "linear",
+		"exposure": 1.0,
+		"contrast": 1.0,
+		"saturation": 1.0,
+		"grain": 0.0,
+		"vignette": 0.0,
+		"mat_use_print": true,
+		"mat_use_street": true
+	},
+	"L3": {
+		"mode": "key_only",
+		"mat_contact_strength": 0.0,
+		"lens_enabled": false,
+		"tonemapper": "linear",
+		"exposure": 1.0,
+		"contrast": 1.0,
+		"saturation": 1.0,
+		"grain": 0.0,
+		"vignette": 0.0,
+		"mat_use_print": true,
+		"mat_use_street": true
+	},
+	"L4": {
+		"mode": "full",
+		"mat_contact_strength": 1.0,
+		"lens_enabled": false,
+		"tonemapper": "linear",
+		"exposure": 1.0,
+		"contrast": 1.0,
+		"saturation": 1.0,
+		"grain": 0.0,
+		"vignette": 0.0,
+		"mat_use_print": true,
+		"mat_use_street": true
+	},
+	"L5": {
+		"mode": "full",
+		"mat_contact_strength": 1.0,
+		"lens_enabled": true,
+		"tonemapper": "linear",
+		"exposure": 1.0,
+		"contrast": 1.0,
+		"saturation": 1.0,
+		"grain": 0.0,
+		"vignette": 0.0,
+		"mat_use_print": true,
+		"mat_use_street": true
+	},
+	"L6": {
+		"mode": "full",
+		"mat_contact_strength": 1.0,
+		"lens_enabled": true,
+		"mat_use_print": true,
+		"mat_use_street": true
+	},
+	"prints_off": {
+		"mode": "full",
+		"mat_contact_strength": 1.0,
+		"lens_enabled": true,
+		"mat_use_print": false,
+		"mat_use_street": false,
+		"mat_plain_color": [
+			0.93,
+			0.91,
+			0.87
+		]
+	}
+}
