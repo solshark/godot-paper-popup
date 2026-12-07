@@ -94,10 +94,10 @@ The demo's `noir_spread.gd` shows the rest: folds that turn about the card's fro
 
 ## Use your own drawing
 
-1. Draw on white paper under flat, even light: no painted shadows, highlights or glow. Avoid lettering; the look reads best without it.
+1. Draw on white paper under flat, even light: no painted shadows, highlights or glow. Avoid lettering; the look reads best without it. Fill the shape in, or draw its outline and close it: where two lines should meet, let them meet. Lines inside the outline can be as thin as you like; they print on the card.
 2. Scan it, or photograph it flat and square.
-3. Make the white ground transparent in any image editor. In GIMP, for example: Layer > Transparency > Add Alpha Channel, then Colors > Color to Alpha with white, then export as PNG. Check that the edge is clean and that no pale halo is left round the shape.
-4. Keep it **one connected shape**, without holes, and with no very thin parts: the cutter keeps only the largest outline it finds, and cuts no holes.
+3. Make **only the white outside the drawing** transparent. The white inside the outline stays: it is the card your lines print on. In GIMP, for example: Layer > Transparency > Add Alpha Channel; select the white round the drawing with the Fuzzy Select tool (hold Shift to add any other outside areas); Edit > Clear; then export as PNG. If the selection runs into the drawing, the outline has a gap: close it with a stroke and select again. Check that the edge is clean and that no pale halo is left round the shape (raise the tool's threshold if one is). Avoid Colors > Color to Alpha here: it also clears the white inside the drawing, which the card needs.
+4. Keep it **one connected shape**, without holes, and with no very thin parts: the cutter keeps only the largest outline it finds, and cuts no holes. A line drawn one stroke wide on its own, such as a lamp's pull cord, becomes a thin strip of card.
 5. Put it in your project and cut it as above (or add a `_build_card(...)` line in the demo).
 
 The format:
