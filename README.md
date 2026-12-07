@@ -148,6 +148,7 @@ Provided as is. Bug reports are welcome as issues, with no promise of an answer.
 
 - **The dev-log:** the studio's YouTube channel, https://www.youtube.com/@blackmeridian.online
 - **Where this look began:** dev-log episode 2, https://youtu.be/hYRpuDNWr6Y
+- **This kit:** dev-log episode 3, https://youtu.be/u2N3QJQ6_eg
 - **Little Village Seasons,** the game the tilt-shift lens was written for (free; iPhone, iPad and Mac): https://apps.apple.com/app/apple-store/id6823715662?pt=129619362&ct=gh-popup-kit&mt=8
 - **Stillflame: Tower Defense** (free to start, with in-app purchases; iPhone, iPad and Mac): https://apps.apple.com/app/apple-store/id6839633523?pt=129619362&ct=gh-popup-kit&mt=8
 - **Black Meridian:** https://blackmeridian.online
